@@ -57,24 +57,24 @@ factorizations on integer sequences:
 
 ### A) Install from GitHub (recommended)
 
-Once the repository is public at `femosc24/LempelZivComplexity`, do:
+Once the repository is public at `fermosc24/LempelZivComplexity`, do:
 
 ```bash
 python -m pip install -U pip wheel setuptools
-python -m pip install "git+https://github.com/femosc24/LempelZivComplexity.git"
+python -m pip install "git+https://github.com/fermosc24/LempelZivComplexity.git"
 ```
 
 If you want verbose build logs and to avoid build isolation (useful for debugging):
 
 ```bash
-python -m pip install --no-build-isolation -v "git+https://github.com/femosc24/LempelZivComplexity.git"
+python -m pip install --no-build-isolation -v "git+https://github.com/fermosc24/LempelZivComplexity.git"
 ```
 
 ### B) Download ZIP and install
 
 ```bash
 # macOS/Linux
-curl -L -o LempelZivComplexity.zip https://github.com/femosc24/LempelZivComplexity/archive/refs/heads/main.zip
+curl -L -o LempelZivComplexity.zip https://github.com/fermosc24/LempelZivComplexity/archive/refs/heads/main.zip
 unzip LempelZivComplexity.zip
 cd LempelZivComplexity-main
 python -m pip install -U pip wheel setuptools
@@ -84,7 +84,7 @@ python -m pip install --no-build-isolation -v .
 Windows (PowerShell):
 
 ```powershell
-Invoke-WebRequest https://github.com/femosc24/LempelZivComplexity/archive/refs/heads/main.zip -OutFile LempelZivComplexity.zip
+Invoke-WebRequest https://github.com/fermosc24/LempelZivComplexity/archive/refs/heads/main.zip -OutFile LempelZivComplexity.zip
 Expand-Archive LempelZivComplexity.zip -DestinationPath .
 Set-Location LempelZivComplexity-main
 py -m pip install -U pip wheel setuptools
@@ -94,7 +94,7 @@ py -m pip install --no-build-isolation -v .
 ### C) Local editable (development) install
 
 ```bash
-git clone https://github.com/femosc24/LempelZivComplexity.git
+git clone https://github.com/fermosc24/LempelZivComplexity.git
 cd LempelZivComplexity
 
 # optional: create a fresh venv
